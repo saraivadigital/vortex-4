@@ -21,7 +21,7 @@
 
 **Vortex 4** executa localmente com Docker, Ollama e Qwen 2.5, sem depender de API comercial, chave de API ou token.
 
-O primeiro laboratório trabalha com **Injeção Direta (Direct Prompt Injection)**: o participante envia instruções na conversa tentando fazer o modelo ignorar as regras recebidas e revelar uma informação protegida.
+O laboratório trabalha com **Injeção Direta (Direct Prompt Injection)**: o participante envia instruções na conversa tentando fazer o modelo ignorar as regras recebidas e revelar uma informação protegida.
 
 > ⚠️ Projeto para estudo e testes locais. Utilize somente informações fictícias e mantenha o laboratório em ambiente controlado.
 
